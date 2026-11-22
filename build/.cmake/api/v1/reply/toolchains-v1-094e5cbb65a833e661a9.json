@@ -14,7 +14,7 @@
 					"linkLibraries" : []
 				},
 				"path" : "D:/cl_compiller/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
-				"version" : "19.44.35229.0"
+				"version" : "19.44.35230.0"
 			},
 			"language" : "C",
 			"sourceFileExtensions" : 
@@ -35,7 +35,7 @@
 					"linkLibraries" : []
 				},
 				"path" : "D:/cl_compiller/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
-				"version" : "19.44.35229.0"
+				"version" : "19.44.35230.0"
 			},
 			"language" : "CXX",
 			"sourceFileExtensions" : 

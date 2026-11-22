@@ -3,8 +3,8 @@ set(CMAKE_HOST_SYSTEM_NAME "Windows")
 set(CMAKE_HOST_SYSTEM_VERSION "10.0.26300")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "AMD64")
 
-set(_CMAKE_INPUT_TOOLCHAIN_FILE [==[D:/for_vv/vcpkg/scripts/buildsystems/vcpkg.cmake]==])
-set(_CMAKE_SYSTEM_TOOLCHAIN_FILE "D:/for_vv/vcpkg/scripts/buildsystems/vcpkg.cmake")
+set(_CMAKE_INPUT_TOOLCHAIN_FILE [==[D:/vleshka/Qt/cmake/qt_vcpkg_toolchain.cmake]==])
+set(_CMAKE_SYSTEM_TOOLCHAIN_FILE "D:/vleshka/Qt/cmake/qt_vcpkg_toolchain.cmake")
 include("${_CMAKE_SYSTEM_TOOLCHAIN_FILE}")
 
 set(CMAKE_SYSTEM "Windows-10.0.26300")

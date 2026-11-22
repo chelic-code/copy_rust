@@ -1062,18 +1062,6 @@
 			"value" : ""
 		},
 		{
-			"name" : "CMAKE_SYSTEM_ENVIRONMENT_ID",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Opaque identifier for the current system environment"
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : ""
-		},
-		{
 			"name" : "CMAKE_TOOLCHAIN_FILE",
 			"properties" : 
 			[
@@ -1083,11 +1071,11 @@
 				},
 				{
 					"name" : "HELPSTRING",
-					"value" : "Path to a CMake toolchain file, read early in the CMake run, that specifies the compilers, toolchain utilities, and target-platform information used when cross-compiling."
+					"value" : "The CMake toolchain file"
 				}
 			],
-			"type" : "UNINITIALIZED",
-			"value" : "D:/for_vv/vcpkg/scripts/buildsystems/vcpkg.cmake"
+			"type" : "FILEPATH",
+			"value" : "D:/vleshka/Qt/cmake/qt_vcpkg_toolchain.cmake"
 		},
 		{
 			"name" : "CMAKE_VERBOSE_MAKEFILE",
@@ -1130,6 +1118,18 @@
 			"value" : "ON"
 		},
 		{
+			"name" : "VCPKG_CHAINLOAD_TOOLCHAIN_FILE",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "UNINITIALIZED",
+			"value" : "D:/vleshka/Qt/cmake/qt_chainload.cmake"
+		},
+		{
 			"name" : "VCPKG_INSTALLED_DIR",
 			"properties" : 
 			[
@@ -1154,18 +1154,6 @@
 			"value" : ""
 		},
 		{
-			"name" : "VCPKG_MANIFEST_INSTALL",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Install the dependencies listed in your manifest:\n    If this is off, you will have to manually install your dependencies.\n    See https://github.com/microsoft/vcpkg/tree/master/docs/specifications/manifests.md for more info.\n"
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : "OFF"
-		},
-		{
 			"name" : "VCPKG_MANIFEST_MODE",
 			"properties" : 
 			[
@@ -1188,6 +1176,18 @@
 			],
 			"type" : "BOOL",
 			"value" : "OFF"
+		},
+		{
+			"name" : "VCPKG_ROOT",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "vcpkg root with Qt6"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "D:/for_vv/vcpkg"
 		},
 		{
 			"name" : "VCPKG_SETUP_CMAKE_PROGRAM_PATH",
