@@ -2,9 +2,9 @@
 
 Консольная игра на выживание для Windows, написанная на C++17. Исследуй карту, добывай ресурсы, крафти инструменты и броню, охоться на зверей и не умри от голода, жажды или усталости.
 
-🌐 **Сайт проекта:** https://chelicpubg228-design.github.io/copy_rust/
+🌐 **Сайт проекта:** https://chelic-code.github.io/copy_rust/
 
-**Сайт GUI версии проекта:** https://chelicpubg228-design.github.io/copy_rust_vibe_code/
+**Сайт GUI версии проекта:** https://chelic-code.github.io/copy_rust_vibe_code/
 ## Скачать
 
 Все версии лежат в папке [`versions`](versions/).
